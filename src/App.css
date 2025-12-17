@@ -1,0 +1,191 @@
+.root {
+  width: 100%;
+}
+
+.App {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.column {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  min-height: 500px;
+  color: #0056b3;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.column:hover {
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15), 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.column h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #0056b3;
+  font-size: 18px;
+  color: #0056b3;
+}
+
+.tasks {
+  margin-top: 16px;
+}
+
+.task {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 8px;
+  cursor: move;
+  display: flex;
+  flex-direction: column;
+  color: black;
+}
+
+.task:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.task-view-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-edit-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-content {
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+.task-button-group {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.task-button-group button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  flex: 1;
+  min-width: 50px;
+  transition: background-color 0.2s ease;
+}
+
+.task-button-group .btn-edit {
+  background-color: #ffc107;
+  color: black;
+}
+
+.task-button-group .btn-edit:hover {
+  background-color: #e0a800;
+}
+
+.task-button-group .btn-delete {
+  background-color: #dc3545;
+  color: white;
+}
+
+.task-button-group .btn-delete:hover {
+  background-color: #c82333;
+}
+
+.task-button-group .btn-save {
+  background-color: #28a745;
+  color: white;
+}
+
+.task-button-group .btn-save:hover {
+  background-color: #218838;
+}
+
+.task-button-group .btn-cancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+.task-button-group .btn-cancel:hover {
+  background-color: #5a6268;
+}
+
+.task input {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 6px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.task input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.column input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 4px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.column input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.column button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.column button:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 12px;
+  margin-bottom: 5px;
+  padding: 4px;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+}
